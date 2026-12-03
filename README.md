@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rakshita Magadum 👋
 
-<!--
-**rakshitamagadum30-maker/rakshitamagadum30-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Machine Learning Student | Aspiring AI Engineer
 
-Here are some ideas to get you started:
+## About Me
+Passionate about building AI solutions and developing software to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python • SQL • Machine Learning • FastAPI • Docker • AWS • Cloud Technologies
+
+## Projects
+- 🌱 Voice-Driven Multimodal AI for Plant Disease Detection
+- 📄 Medical RAG Assistant
+- 🛒 Online Shopping Application
+
+## Currently Learning
+Backend Development • Docker • AWS Cloud Deployment
+
+## Connect
+- [LinkedIn](https://www.linkedin.com/in/rakshita-magadum-73a251389/)
+- [GitHub](https://github.com/rakshitamagadum30-maker)
